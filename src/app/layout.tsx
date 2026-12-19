@@ -13,8 +13,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Tic-Tac-Toe | Next.js + React 19",
-  description: "Simple Tic-Tac-Toe game built with reusable Next.js & React 19 components.",
+  title: "Tic-Tac-Toe | By Richard",
+  description: "Play Tic-Tac-Toe with Nova & Blaze — built by Richard.",
 };
 
 const RootLayout = ({ children }: LayoutProps<"/">) => {
